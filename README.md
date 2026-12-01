@@ -5,6 +5,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C5364&center=true&vCenter=true&width=620&lines=Software+engineer+%C2%B7+Brussels;Payment+%26+API+systems+in+production;Growing+into+AI+at+42+Brussels;RAG+pipelines+%C2%B7+Function+calling" alt="Software engineer, payment and API systems, growing into AI" />
 </p>
+
 ## Hi, I'm Thomas 👋
  
 **Software engineer in Brussels.** I spent three years on production back ends: a payment authorisation platform running at 99.9% uptime, REST and SOAP integrations, and ERP systems for enterprise clients. So I care less about the demo and more about what happens when code meets real users, real data and 3 a.m. incidents.
@@ -48,14 +49,16 @@ I also started on the business side (Solvay, Louvain School of Management), whic
 <details>
 <summary>More from 42 Brussels</summary>
 - **Codexion**: multithreaded application in C, mutexes for safe access to shared resources. [Repo](https://github.com/ThomasMattelaer/42-codexion)
-- **A-Maze-ing**: maze generation with DFS and shortest-path solving with BFS, in Python. [Repo](https://github.com/ThomasMattelaer/42-A_maze_ing)
-- **push_swap**: stack-sorting algorithm in C, optimised to use as few operations as possible. [Repo](https://github.com/ThomasMattelaer/42-push_swap)
+- **A-Maze-ing**: maze generation with DFS and shortest-path solving with BFS, in Python. [Repo] (https://github.com/ThomasMattelaer/42-A_maze_ing)
+- **push_swap**: stack-sorting algorithm in C, optimised to use as few operations as possible. [Repo] (https://github.com/ThomasMattelaer/42-push_swap)
 </details>
+
 ## 🔭 What I'm working on now
  
 - Going deeper into software engineering at **42 Brussels** (peer-to-peer, project-based, no teachers, lots of C and Python).
 - Learning AI engineering by building: evaluating retrieval quality in my RAG pipeline and adding new tools to the function-calling project.
 - Looking for my next role as a **software engineer**, ideally in a team where I can grow into AI work. Brussels or remote.
+
 ## 🛠 Toolbox
  
 <p align="center">
@@ -80,11 +83,13 @@ I also started on the business side (Solvay, Louvain School of Management), whic
     <img src="https://raw.githubusercontent.com/ThomasMattelaer/ThomasMattelaer/output/github-snake.svg" alt="Contribution snake" />
   </picture>
 </p>
+
 ## 🌍 A bit more
  
 - I speak French (native), English (professional) and some Dutch.
 - I studied a semester in the US (Western Carolina University) and later handled US clients across time zones.
 - Team sports player (football, padel) ⚽ 🎾 and a social butterfly 🦋
+
 ## 📫 Let's talk
  
 If you're looking for a software engineer who has kept systems running in production and is now growing into AI, I'd love to hear from you.
