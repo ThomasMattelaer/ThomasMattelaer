@@ -1,42 +1,65 @@
-### Hi there 👋 My name is Thomas
+# Hi, I'm Thomas 👋
 
+**AI engineer in Brussels.** I build LLM systems that have to work in the real world: retrieval pipelines, agents that call functions reliably, and the boring-but-critical plumbing around them.
 
-- 🌱 Gratuated from Le Wagon in Brussels (batch #1110)
-- 👨‍💻 Working at Novutech as a Technical Consultant
-- 🦦 I’m currently working on SuiteScripts, a Javascript based language for Netsuite ERP. 
-- 👨‍💻 I have worked on Ruby on Rails, React, C.
-- ⚡ Fun fact: I love doing sport, discover new great places to eat, and sharing beer(s)
-- 📫 How to reach me: Mattealer.thomas@hotmail.com
+Before AI, I spent three years on production back ends: a payment authorisation platform running at 99.9% uptime, REST and SOAP integrations, and ERP systems for enterprise clients. So I care less about the demo and more about what happens when it meets real users, real data and 3 a.m. incidents.
 
-<h3 align="left">Programming Languages:</h3>
-<p align="left">
-  <a href="https://www.ruby-lang.org/en/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-</p>
-<h3 align="left">Frontend Development:</h3>
-<p align="left">
-  <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
-  <a href="https://sass-lang.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a>
-  <a href="https://webpack.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a>
-</p>
-<h3 align="left">Frameworks:</h3>
-<p align="left">
-  <a href="https://rubyonrails.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rails/rails-original-wordmark.svg" alt="rails" width="40" height="40"/> </a>
-  <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>
-</p>
-<h3 align="left">Database:</h3>
-<p align="left">
-  <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
-  <a href="https://www.sqlite.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a>
-</p>
-<h3 align="left">Tools:</h3>
-<p align="left">
-  <a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a>
-  <a href="https://www.figma.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a>
-  <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-</p>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/thomas-mattelaer-1326311aa/" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="thomasmattelaer" height="30" width="40" /></a>
-</p>
+I also started on the business side (Solvay, Louvain School of Management), which means I like talking to the people who have the problem before I write the code.
+
+## 🧠 What I've built
+
+### RAG Against the Machine
+**Problem:** LLMs answer confidently, even when they don't know your documents.
+**What I built:** a modular Retrieval-Augmented Generation pipeline, with each stage swappable: chunk → index → retrieve → augment → answer. Built to experiment with how each step changes answer quality.
+**Stack:** Python · TODO: embedding model / vector store / LLM used
+👉 [Repo](TODO: link)
+
+### Call Me Maybe: function-calling agent
+**Problem:** an agent is only useful if its tool calls are valid every time, not most of the time.
+**What I built:** an AI agent that calls functions using constrained decoding, so the model's output is forced into a valid call format instead of hoping it parses.
+**Stack:** Python · TODO: model / library used
+👉 [Repo](TODO: link)
+
+### Fly-in: drone route optimisation
+**Problem:** route several drones at once, efficiently, without them getting in each other's way.
+**What I built:** a Python route planner based on Dijkstra's algorithm, plus extra optimisation logic for the multi-drone case.
+**Stack:** Python · graph algorithms
+👉 [Repo](TODO: link)
+
+<details>
+<summary>More from 42 Brussels</summary>
+
+- **Codexion**: multithreaded application in C, mutexes for safe access to shared resources. [Repo](TODO: link)
+- **A-Maze-ing**: maze generation with DFS and shortest-path solving with BFS, in Python. [Repo](TODO: link)
+- **push_swap**: stack-sorting algorithm in C, optimised to use as few operations as possible. [Repo](TODO: link)
+
+</details>
+
+## 🔭 What I'm working on now
+
+- Going deeper into software engineering at **42 Brussels** (peer-to-peer, project-based, no teachers, lots of C and Python).
+- Pushing my RAG and agent projects further: TODO: one concrete next step (e.g. evaluating retrieval quality, adding a new tool to the agent).
+- Looking for my next role as an **AI engineer** in Brussels or remote.
+
+## 🛠️ Toolbox
+
+**AI / LLM:** RAG pipelines, function calling, constrained decoding, AI agents
+**Languages:** Python, JavaScript, SQL, C
+**Back end:** REST and SOAP APIs, system integrations, relational databases
+**Cloud:** AWS (Certified Cloud Practitioner and Solutions Architect)
+**Foundations:** data structures, graph algorithms (Dijkstra, BFS, DFS), multithreading
+**Workflow:** Git, Postman, Jira, Agile, production support and incident response
+
+## 🌍 A bit more
+
+- I speak French (native), English (professional) and some Dutch.
+- I studied a semester in the US (Western Carolina University) and later handled US clients across time zones.
+- TODO (optional): one real thing about you outside code. A sport, a hobby, a side obsession.
+
+## 📫 Let's talk
+
+If you're building something with LLMs and need someone who can also keep it running in production, I'd love to hear about it.
+
+- ✉️ TODO: confirm email
+- 💼 [LinkedIn](https://www.linkedin.com/in/Thomas-Mattelaer)
+- 📍 Brussels, Belgium
