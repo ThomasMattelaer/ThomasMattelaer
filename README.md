@@ -11,34 +11,34 @@ I also started on the business side (Solvay, Louvain School of Management), whic
 ### RAG Against the Machine
 **Problem:** LLMs answer confidently, even when they don't know your documents.
 **What I built:** a modular Retrieval-Augmented Generation pipeline, with each stage swappable: chunk → index → retrieve → augment → answer. Built to experiment with how each step changes answer quality.
-**Stack:** Python · TODO: embedding model / vector store / LLM used
-👉 [Repo](TODO: link)
+**Stack:** Python · OOP/ embedding model / vector store / LLM used / Retrieval Augment
+👉 [Repo] (https://github.com/ThomasMattelaer/42-rag-against-the-machine)
 
 ### Call Me Maybe: function-calling agent
 **Problem:** an agent is only useful if its tool calls are valid every time, not most of the time.
 **What I built:** an AI agent that calls functions using constrained decoding, so the model's output is forced into a valid call format instead of hoping it parses.
-**Stack:** Python · TODO: model / library used
-👉 [Repo](TODO: link)
+**Stack:** Python · Function Calling / Constrained Decoding / model / library used
+👉 [Repo](https://github.com/ThomasMattelaer/42-call-me-maybe)
 
 ### Fly-in: drone route optimisation
 **Problem:** route several drones at once, efficiently, without them getting in each other's way.
 **What I built:** a Python route planner based on Dijkstra's algorithm, plus extra optimisation logic for the multi-drone case.
 **Stack:** Python · graph algorithms
-👉 [Repo](TODO: link)
+👉 [Repo](https://github.com/ThomasMattelaer/42-Fly-in)
 
 <details>
 <summary>More from 42 Brussels</summary>
 
-- **Codexion**: multithreaded application in C, mutexes for safe access to shared resources. [Repo](TODO: link)
-- **A-Maze-ing**: maze generation with DFS and shortest-path solving with BFS, in Python. [Repo](TODO: link)
-- **push_swap**: stack-sorting algorithm in C, optimised to use as few operations as possible. [Repo](TODO: link)
+- **Codexion**: multithreaded application in C, mutexes for safe access to shared resources. [Repo](https://github.com/ThomasMattelaer/42-codexion)
+- **A-Maze-ing**: maze generation with DFS and shortest-path solving with BFS, in Python. [Repo](https://github.com/ThomasMattelaer/42-A_maze_ing)
+- **push_swap**: stack-sorting algorithm in C, optimised to use as few operations as possible. [Repo](https://github.com/ThomasMattelaer/42-push_swap)
 
 </details>
 
 ## 🔭 What I'm working on now
 
 - Going deeper into software engineering at **42 Brussels** (peer-to-peer, project-based, no teachers, lots of C and Python).
-- Pushing my RAG and agent projects further: TODO: one concrete next step (e.g. evaluating retrieval quality, adding a new tool to the agent).
+- Pushing my RAG and agent projects further: evaluating retrieval quality, adding a new tool to the agent.
 - Looking for my next role as an **AI engineer** in Brussels or remote.
 
 ## 🛠️ Toolbox
@@ -54,12 +54,12 @@ I also started on the business side (Solvay, Louvain School of Management), whic
 
 - I speak French (native), English (professional) and some Dutch.
 - I studied a semester in the US (Western Carolina University) and later handled US clients across time zones.
-- TODO (optional): one real thing about you outside code. A sport, a hobby, a side obsession.
+- Sport team player (Football, Padel) ⚽ 🎾 and Social Butterfly 🦋 
 
 ## 📫 Let's talk
 
 If you're building something with LLMs and need someone who can also keep it running in production, I'd love to hear about it.
 
-- ✉️ TODO: confirm email
+- ✉️ [Mattelaer.thomas@hotmail.com](mailto:mattelaer.thomas@hotmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/Thomas-Mattelaer)
 - 📍 Brussels, Belgium
