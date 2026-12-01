@@ -64,12 +64,14 @@ I also started on the business side (Solvay, Louvain School of Management), whic
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,js,c,aws,pytorch,git,github,postman&perline=8" alt="Python, JavaScript, C, AWS, PyTorch, Git, GitHub, Postman" />
 </p>
-**Languages:** Python, JavaScript, SQL, C<br>
-**Back end:** REST and SOAP APIs, system integrations, relational databases<br>
-**Cloud:** AWS (Certified Cloud Practitioner and Solutions Architect)<br>
-**Foundations:** data structures, graph algorithms (Dijkstra, BFS, DFS), multithreading<br>
-**AI (learning by building):** RAG pipelines, function calling, constrained decoding, Hugging Face Transformers<br>
-**Workflow:** Git, Postman, Jira, Agile, production support and incident response
+<p>
+  <b>Languages:</b> Python, JavaScript, SQL, C<br>
+  <b>Back end:</b> REST and SOAP APIs, system integrations, relational databases<br>
+  <b>Cloud:</b> AWS (Certified Cloud Practitioner and Solutions Architect)<br>
+  <b>Foundations:</b> data structures, graph algorithms (Dijkstra, BFS, DFS), multithreading<br>
+  <b>AI (learning by building):</b> RAG pipelines, function calling, constrained decoding, Hugging Face Transformers<br>
+  <b>Workflow:</b> Git, Postman, Jira, Agile, production support and incident response
+</p>
  
 ## 📊 On GitHub
  
