@@ -8,11 +8,11 @@
 
 ## Hi, I'm Thomas 👋
  
-**Software engineer in Brussels.** I spent three years on production back ends: a payment authorisation platform running at 99.9% uptime, REST and SOAP integrations, and ERP systems for enterprise clients. So I care less about the demo and more about what happens when code meets real users, real data and 3 a.m. incidents.
- 
-Right now I'm at **42 Brussels**, sharpening my fundamentals and moving towards AI engineering, one project at a time: a RAG pipeline, a function-calling agent, and whatever comes next.
- 
-I also started on the business side (Solvay, Louvain School of Management), which means I like talking to the people who have the problem before I write the code.
+Software engineer based in Brussels, with three years of experience on production back ends: a payment authorisation platform running at 99.9% uptime, REST and SOAP integrations, and ERP systems for enterprise clients.
+
+I started on the business side (Solvay, Louvain School of Management), so I like to understand the problem and the people behind it before writing code.
+
+I'm now at 42 Brussels, strengthening my fundamentals in C and Python through project-based work, from algorithms to multithreading to my first LLM projects.
  
 ## 🧠 What I've built
  
